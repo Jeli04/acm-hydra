@@ -1,12 +1,12 @@
 import Landing from "../components/Landing";
 import React, { Suspense } from "react";
-import Introduction from "../components/Introduction";
-import Stats from "../components/Stats";
-import Upcoming from "../components/Upcoming";
-import Learn from "../components/Learn";
-import Inspire from "../components/Inspire";
+import Introduction from "../components/Introduction"; // complete this
+import Stats from "../components/Stats"; //complete this
+import Upcoming from "../components/Upcoming"; // complete this
+import Learn from "../components/Learn"; // compelte this
+import Inspire from "../components/Inspire"; // compelte this
 import Head from "next/head";
-import Opportunities from "../components/Opportunities";
+import Opportunities from "../components/Opportunities"; // complete this
 const IndexPage = () => {
 	return (
 		<div className='overflow-y-auto overflow-x-auto'>
@@ -20,12 +20,8 @@ const IndexPage = () => {
 			<Landing />
 			<Suspense fallback={<div>Loading...</div>}>
 				<section>
-					<Introduction />
-					<Stats />
-					<Opportunities />
-					<Upcoming size={3} />
-					<Learn />
-					<Inspire />
+					{/* Complete this */}
+					
 				</section>
 			</Suspense>
 		</div>
