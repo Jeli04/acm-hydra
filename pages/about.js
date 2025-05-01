@@ -8,10 +8,6 @@ const About = () => {
 	return (
 		<>
 			<title>About</title>
-			<Vision />
-			<What />
-			<Why />
-			<Gallery />
 		</>
 	);
 };
