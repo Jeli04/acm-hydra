@@ -6,8 +6,6 @@ const Join = () => {
 	return (
 		<div>
 			<title>Join Us</title>
-			<Faq />
-			<StudentOrgs />
 		</div>
 	);
 };
