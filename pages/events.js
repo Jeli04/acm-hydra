@@ -6,8 +6,6 @@ const Events = () => {
 	return (
 		<div>
 			<title>Events</title>
-			<CalendarEvents />
-			<Upcoming size={8} />
 		</div>
 	);
 };
